@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="2.5">
+    <servlet>
+        <servlet-name>comicService</servlet-name>
+        <servlet-class>lab.web.server.ComicServiceImpl</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>comicService</servlet-name>
+        <url-pattern>/comicmodule/comicService</url-pattern>
+    </servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>ComicModule.html</welcome-file>
+    </welcome-file-list>
+</web-app>
